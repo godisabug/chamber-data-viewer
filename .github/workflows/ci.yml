@@ -24,7 +24,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Check workflow syntax and permissions
-        uses: godisabug/workflows/lint-workflows@dd4f8ed033def8b3b39d8143a7ba18b59e34c086 # v1.1.0
+        uses: godisabug/workflows/lint-workflows@90e44cc252fdfbefff65a39ec4b317c5f0001ca2 # v1.1.1
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: "24.x"
