@@ -40,6 +40,8 @@ npm run tauri dev
 
 ## 验证
 
+PR 和 `main` 上的提交自动运行前端检查、测试与构建，并在 Windows 上用锁定的依赖运行 Rust 测试。CI 只用仓库测试夹具，不打包、不发布应用。
+
 ```powershell
 npm test
 npm run build
