@@ -12,7 +12,7 @@ permissions:
 
 jobs:
   codex:
-    uses: godisabug/workflows/.github/workflows/codex-pr-review.yml@dd4f8ed033def8b3b39d8143a7ba18b59e34c086 # v1.1.0
+    uses: godisabug/workflows/.github/workflows/codex-pr-review.yml@90e44cc252fdfbefff65a39ec4b317c5f0001ca2 # v1.1.1
     with:
       prefer-native-review: true
       extra-instructions: |
